@@ -115,14 +115,14 @@ const edit = function ({ attributes, setAttributes, clientId }) {
               <span className='hidden'>Prev</span>
             </span>
           </button>
-          <button
-            className='btn center'
+          <span
+            className='btn center play-state'
             type="button"
             onClick={() => setIsPlaying(!isPlaying)}
             aria-pressed={isPlaying}
           >
             <span className='pause'>{isPlaying ? 'Pause' : 'Play'}</span>
-          </button>
+          </span>
           <button className='btn right'>
             <span className='next'>
               < NextSvg />

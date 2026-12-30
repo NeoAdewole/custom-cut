@@ -184,15 +184,10 @@
 /* --- Pause/play indicator button --- */
 .wp-block-custom-cut-slider .indicators .pause-play {
   display: flex;
-  align-items: center;
   justify-content: center;
   background: rgba(0, 0, 0, 0.5);
-  border: 1.5px solid rgba(255, 255, 255, 0.8);
   box-shadow: 0 1px 5px rgba(0, 0, 0, 0.4);
   cursor: pointer;
-  padding: 0;
-  line-height: 1;
-  border-radius: 50%;
   transition: background-color 0.2s ease, transform 0.2s ease;
   flex-shrink: 0;
 }
@@ -214,8 +209,6 @@
 }
 
 .wp-block-custom-cut-slider .indicators .pause-play svg {
-  width: 55%;
-  height: 55%;
   color: #fff;
   display: block;
   overflow: visible;

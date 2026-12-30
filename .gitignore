@@ -13,3 +13,7 @@ build/*
 CLAUDE.md
 PLAN.md
 implementation.md
+.claude/*
+!.claude/skills/
+.claude/skills/*/evidence/
+.claude/skills/*/auth.json
