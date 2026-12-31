@@ -217,6 +217,9 @@ document.addEventListener('DOMContentLoaded', () => {
           nextSlide();
           stopAutoplay();
         } else if (e.code === 'Space') {
+          // Let a focused button or link handle Space itself (e.g. the pause/play button),
+          // otherwise the slideshow would toggle twice.
+          if (e.target !== slider && e.target.closest('button, a, input, select, textarea, [role="button"]')) return;
           e.preventDefault();
           isPlaying ? stopAutoplay() : startAutoplay();
         }

@@ -78,16 +78,16 @@ $slider_attributes = [
       <button
         type='button'
         class='indicator pause-play'
-        aria-label='<?php echo $autoplay ? 'Pause slideshow' : 'Play slideshow'; ?>'
+        aria-label='<?php echo esc_attr($autoplay ? __('Pause slideshow', 'custom-cut') : __('Play slideshow', 'custom-cut')); ?>'
       >
-        <span class='pause-icon'>
-          <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='currentColor'>
+        <span class='pause-icon' aria-hidden='true'>
+          <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='currentColor' focusable='false'>
             <rect x='6' y='4' width='4' height='16'/>
             <rect x='14' y='4' width='4' height='16'/>
           </svg>
         </span>
-        <span class='play-icon'>
-          <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='currentColor'>
+        <span class='play-icon' aria-hidden='true'>
+          <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='currentColor' focusable='false'>
             <polygon points='5,3 19,12 5,21'/>
           </svg>
         </span>

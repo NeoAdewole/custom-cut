@@ -117,9 +117,15 @@ const edit = function ({ attributes, setAttributes, clientId }) {
           </button>
           <span
             className='btn center play-state'
-            type="button"
+            role="button"
+            tabIndex={0}
             onClick={() => setIsPlaying(!isPlaying)}
-            aria-pressed={isPlaying}
+            onKeyDown={(event) => {
+              if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                setIsPlaying(!isPlaying);
+              }
+            }}
           >
             <span className='pause'>{isPlaying ? 'Pause' : 'Play'}</span>
           </span>
